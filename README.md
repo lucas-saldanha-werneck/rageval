@@ -44,7 +44,7 @@ With 16 documents and 14 questions, k=3:
 | ngram | 0.79 | 0.66 |
 | rrf | 0.64 | 0.60 |
 
-Fusing the two lowered hit@3 from 0.79 to 0.64. Each retriever alone found 11 of 14 answers, but they missed different ones, and with only two weak lists the fusion pushed two good hits out of the top three. Hybrid search is not better by default. You have to measure it on your own questions, and this is the kind of check the tool is for. This is a statement about this toy data and these toy retrievers, not about hybrid search in general.
+Fusing the two lowered hit@3 from 0.79 to 0.64. Each retriever alone found 11 of 14 answers, but they missed different ones (bm25 alone found the laptop question, ngram alone found the remote-work one). RRF found 9 of 14: the answer sat at a middling rank in both lists, so fusion did not lift it into the top three. Hybrid search is not better by default. You have to measure it on your own questions, and this is the kind of check the tool is for. This is a statement about this toy data and these toy retrievers, not about hybrid search in general.
 
 ## What was tested
 
