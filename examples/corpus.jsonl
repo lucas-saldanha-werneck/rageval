@@ -1,0 +1,16 @@
+{"id": "vpn-setup", "text": "To set up the VPN, install the client, sign in with your company account and choose the nearest gateway."}
+{"id": "vpn-error-809", "text": "VPN error 809 means the connection was blocked. Open UDP ports 500 and 4500 on your router, then reconnect."}
+{"id": "pw-reset", "text": "To reset your password, open the login page, click Forgot password and follow the e-mail link within 15 minutes."}
+{"id": "mfa-lost", "text": "If you lose your phone, ask the help desk to disable multi-factor authentication and enroll a new device."}
+{"id": "expense-policy", "text": "Expenses above 200 dollars need manager approval before purchase. Keep every receipt for 90 days."}
+{"id": "travel-booking", "text": "Book flights and hotels through the travel portal. Economy class is required for trips under six hours."}
+{"id": "pto-request", "text": "Request paid time off in the HR portal at least two weeks ahead. Your manager approves or declines it."}
+{"id": "sick-leave", "text": "For sick leave, tell your manager the same morning and add a medical note after three days."}
+{"id": "laptop-refresh", "text": "Laptops are replaced every four years. Submit a hardware request to start a refresh."}
+{"id": "printer-queue", "text": "If a print job is stuck, clear the queue from the printer menu and send the document again."}
+{"id": "wifi-guest", "text": "Visitors can join the guest wireless network. Reception prints a daily access code."}
+{"id": "onboarding", "text": "New hires get accounts, a laptop and a buddy on day one. The first week covers security training."}
+{"id": "sec-training", "text": "Annual security training is mandatory. Phishing simulations run every quarter."}
+{"id": "data-retention", "text": "Customer records are kept for seven years, then deleted. Backups follow the same schedule."}
+{"id": "incident-report", "text": "Report a security incident to the help desk right away, even if you are not sure it is real."}
+{"id": "remote-work", "text": "Remote work is allowed up to three days a week. Core hours are 10:00 to 15:00 local time."}

@@ -1,0 +1,14 @@
+{"query": "vpn error 809", "relevant": ["vpn-error-809"]}
+{"query": "how do I reset my password", "relevant": ["pw-reset"]}
+{"query": "I forgot my login credentials", "relevant": ["pw-reset"]}
+{"query": "my phone was stolen and I cannot approve sign-in", "relevant": ["mfa-lost"]}
+{"query": "do I need approval to buy something expensive", "relevant": ["expense-policy"]}
+{"query": "which class of plane ticket am I allowed", "relevant": ["travel-booking"]}
+{"query": "how far ahead should I ask for vacation", "relevant": ["pto-request"]}
+{"query": "I am ill today, what do I do", "relevant": ["sick-leave"]}
+{"query": "how often do I get a new computer", "relevant": ["laptop-refresh"]}
+{"query": "printing is jammed", "relevant": ["printer-queue"]}
+{"query": "how long do you keep customer data", "relevant": ["data-retention"]}
+{"query": "I clicked a suspicious link", "relevant": ["incident-report", "sec-training"]}
+{"query": "working from home rules", "relevant": ["remote-work"]}
+{"query": "wifi for visitors", "relevant": ["wifi-guest"]}
